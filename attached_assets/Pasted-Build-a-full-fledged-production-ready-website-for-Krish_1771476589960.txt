@@ -1,0 +1,182 @@
+Build a full-fledged production-ready website for "KrishiSahay – AI Agricultural Assistant".
+
+IMPORTANT:
+There should be NO separate landing page.
+When users open the website, they should directly see the main dashboard interface.
+There should NOT be separate “Ask by Voice” or “Ask by Text” entry buttons.
+Everything should operate within a single unified main page.
+
+------------------------------------------------------
+
+MANDATORY: Integrate a real working LLM API.
+Choose and fully implement one:
+- Groq API (Recommended)
+- OpenAI API
+- Google Gemini API
+
+The API must:
+- Be connected in backend
+- Use environment variables (.env)
+- Have proper error handling
+- Restrict responses to agriculture domain
+- Support multilingual output
+- Save chat history in MongoDB
+
+------------------------------------------------------
+
+Objective:
+KrishiSahay is an AI-powered agricultural assistant that provides instant farming guidance via text and voice in the user’s selected language.
+
+The UI must be:
+- Extremely simple for illiterate farmers
+- Professional and structured enough to demonstrate to CEOs and investors
+
+------------------------------------------------------
+
+Supported Languages (Strictly Only These):
+- English
+- Hindi
+- French
+- Telugu
+- Tamil
+- Marathi
+- Kannada
+- Malayalam
+
+All:
+- Text responses
+- Voice responses
+- Interface content
+
+Must work in all the above languages.
+
+------------------------------------------------------
+
+Main Dashboard (Direct Entry Page):
+
+When user opens website:
+- Show chatbot interface immediately
+- Large mic button inside chat interface
+- Language selector at top
+- Simple navigation sidebar or bottom navigation
+
+Main Components:
+
+1) AI Chat Section:
+   - Chat history panel
+   - Text input box
+   - Mic button inside input area
+   - Send button
+   - LLM API connected
+   - Translate output automatically
+   - Save conversation to MongoDB
+
+2) Voice Assistant:
+   - Speech-to-Text for all supported languages
+   - Text-to-Speech response in selected language
+   - One-click mic
+   - Audio playback controls
+
+3) Weather Section:
+   - Location-based weather integration
+
+4) Crop Advisory Section:
+   - Crop suggestions
+   - Seasonal recommendations
+
+5) Government Schemes Section:
+   - Simple cards with scheme summaries
+
+6) Soil Advisory Section:
+   - Soil input form
+   - AI-based suggestions
+
+7) Profile Section:
+   - Language preference
+   - Account details
+   - Logout
+
+------------------------------------------------------
+
+Login Page (Simple & Optional):
+- Phone OTP login
+- Email + Password login
+- Clean and minimal UI
+- Store language preference in user profile
+
+------------------------------------------------------
+
+Backend Requirements:
+- Node.js + Express
+- MongoDB integration
+- JWT authentication
+- REST API routes
+- Modular folder structure
+- LLM API integration (fully functional)
+- Translation API integration
+- Speech API integration
+- Rate limiting
+- Proper error handling middleware
+
+------------------------------------------------------
+
+Database Collections:
+- Users (with language preference)
+- Chat History
+- Crop Advisory Data
+- Admin Announcements
+
+------------------------------------------------------
+
+Admin Panel:
+- View user count
+- Monitor chat logs
+- API usage tracking
+- Post announcements
+
+------------------------------------------------------
+
+Technical Presentation Section (For CEO Demo):
+- System architecture diagram
+- API flow explanation
+- AI model explanation
+- Scalability overview
+- Security measures
+- Deployment strategy (AWS/GCP/Azure)
+- Docker-ready setup
+
+------------------------------------------------------
+
+Design Requirements:
+- Clean, modern UI
+- Large buttons
+- Icon-based navigation
+- Green + earthy color palette
+- Mobile-first design
+- Responsive layout
+- Large font mode
+- High contrast mode
+- Voice-only navigation option
+
+------------------------------------------------------
+
+Tech Stack:
+Frontend: React + TailwindCSS
+Backend: Node.js + Express
+Database: MongoDB
+LLM API: Fully implemented and functional
+Voice API: Web Speech API / Google Speech
+Translation API: Integrated
+Deployment-ready with Docker
+
+------------------------------------------------------
+
+Deliver:
+- Complete frontend code
+- Complete backend code
+- Working LLM integration
+- Database schema
+- API routes
+- Sample .env file
+- Deployment instructions
+- README.md
